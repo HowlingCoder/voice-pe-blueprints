@@ -6,7 +6,7 @@ Home Assistant blueprints that make the [Voice PE](https://www.home-assistant.io
 | --- | --- |
 | [Mute on command](#mute-on-command) | Mutes media players in the room while the assistant listens |
 | [Lower volume on command](#lower-volume-on-command) | Turns media players in the room down while the assistant listens, then restores each volume |
-| [Find my phone](#find-my-phone) | Says a voice command, your phone speaks until you tap "Found it!" |
+| [Find my phone](#find-my-phone) | Makes your phone speak on voice command until you tap "Found it!" |
 
 ## Mute on command
 
